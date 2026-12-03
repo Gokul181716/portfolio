@@ -3,7 +3,9 @@
 const text = [
 "Full Stack Developer",
 "Machine Learning Enthusiast",
-"AI & Data Science Student"
+"AI & Data Science Student",
+"AI / ML Engineer",
+"RAG & Explainable AI Developer"
 ];
 
 let count = 0;
