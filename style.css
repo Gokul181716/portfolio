@@ -129,3 +129,63 @@ max-width:1000px;
 margin:auto;
 margin-bottom:60px;
 }
+
+.meta{
+color:#93c5fd;
+font-size:14px;
+margin-bottom:12px;
+}
+
+.card ul{
+text-align:left;
+margin:12px 0 0 18px;
+line-height:1.6;
+}
+
+.card li{
+margin-bottom:6px;
+}
+
+.research-card{
+max-width:900px;
+margin:0 auto 30px;
+text-align:left;
+}
+
+.contact a{
+color:#93c5fd;
+}
+
+.cert-list{
+max-width:900px;
+margin:auto;
+display:grid;
+gap:12px;
+text-align:left;
+}
+
+.cert-list div{
+background:#1e293b;
+padding:15px 20px;
+border-radius:8px;
+line-height:1.5;
+}
+
+@media (max-width:700px){
+
+nav{
+flex-direction:column;
+gap:12px;
+padding:16px 20px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero h1{
+font-size:36px;
+}
+
+}
